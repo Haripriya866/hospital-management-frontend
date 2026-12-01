@@ -1,0 +1,113 @@
+
+.admin input[type="submit"]{
+    background-color: #4f54e8;
+    border:2px solid #4f54e8;
+    color:white;
+    border-radius:4px;
+    cursor: pointer;
+    padding: 5px 15px;
+}
+.bread{
+    background-color: #4f54e8;
+}
+.bread h1{
+    color:#fff;
+    background-color: transparent;
+    padding: 30px 0px;
+    text-align: center;
+}
+.admin .admin_image{
+    max-width:100%;
+    height: auto;
+}
+
+.admin form{
+    box-shadow:1px 2px 13px 1px #b6b5b5;
+    padding: 1.25rem;
+}
+@media (min-width: 768px){ 
+    .admin form{
+        padding: 2.2rem;
+    }
+}
+
+.admin a{
+    text-decoration: none;
+}
+
+.logo_image{
+    width:60px;
+    height: 60px;
+}
+.header{
+    min-width: 100%;
+    border-bottom:2px solid #4f54e8;
+    margin-bottom: 20px;
+}
+header .username{
+    text-transform:uppercase;
+    font-weight:600;
+    font-size: 15px;
+    letter-spacing:0.4px;
+    color:#4f54e8;
+
+}
+.sidebar{
+    list-style: none;
+    background-color: #4f54e8;
+    overflow-y:auto;
+    overflow-x: hidden;
+}
+
+@media (min-width: 992px){
+    .sidebar{
+        height: 100vh;
+        position: sticky;
+        top: 0;
+    }
+}
+
+.sidebar li{
+    padding:10px 0px;
+    
+}
+.sidebar li a{
+    font-weight:600;
+    color:#fff;
+}
+textarea{
+    height:100px;
+}
+
+.footer{
+    background-color: #4f54e8;
+    padding:10px 0px;
+    position: fixed;
+    bottom: 0px;
+    width: 100%;  
+    
+}
+
+footer p{
+    color:#fff;
+    margin:0;
+    text-align: center;
+}
+.book_appointment{
+    background-color: #4f54e8;
+}
+.book_appointment h1{
+    color:#fff;
+    letter-spacing: 0.4px;
+    line-height: 27px;
+    font-weight: 600;
+    text-align: center;
+    padding:40px 0px;
+    background-color: transparent;
+
+}
+.bx_shadow{
+    box-shadow:1px 2px 5px 1px #ccc;
+    padding:30px 10px;
+    border-radius: 10px;
+}

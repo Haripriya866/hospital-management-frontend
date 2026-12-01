@@ -1,0 +1,13 @@
+header{
+    border-bottom:2px solid #4f54e8;
+}
+.logo_image{
+    width:60px;
+    height: 60px;
+}
+header .navigation_link{
+    text-transform:uppercase;
+    letter-spacing: 0.4px;
+    font-weight:600;
+    font-size:15px;
+}
